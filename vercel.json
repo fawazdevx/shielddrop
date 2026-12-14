@@ -1,0 +1,7 @@
+{
+  "$schema": "https://vercel.sh",
+  "outputDirectory": "frontend/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
